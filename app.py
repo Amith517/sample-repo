@@ -1,1 +1,1 @@
-print ("amith Reddy")
+print "amith Reddy")
